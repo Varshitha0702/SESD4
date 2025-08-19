@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - College Fest 2025</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #f5f7fa; color: #333; line-height: 1.6; }
+
+    header { background: linear-gradient(135deg, #1d2671, #c33764); color: white; padding: 30px 20px; text-align: center; }
+    header h1 { font-size: 2.5rem; }
+    header p { font-size: 1.1rem; }
+
+    nav { background: #1d2671; padding: 12px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #ffcc00; }
+
+    h2 { text-align: center; margin: 30px 0 15px; font-size: 2rem; color: #1d2671; }
+    h2::after { content: ""; display: block; width: 80px; height: 4px; background: #c33764; margin: 10px auto; border-radius: 2px; }
+
+    .gallery { max-width: 1100px; margin: 0 auto 50px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 0 20px; }
+    figure { background: white; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); overflow: hidden; transition: 0.3s; }
+    figure:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+    img { width: 100%; height: 220px; object-fit: cover; display: block; }
+    figcaption { padding: 12px; text-align: center; font-size: 1rem; background: #fafafa; color: #555; }
+
+    footer { background: #1d2671; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+    footer a { color: #ffcc00; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Annual Fest 2025</h1>
+    <p>Memories captured from our amazing celebrations</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Schedule</a>
+    <a href="gallery.html">Gallery</a>
+  </nav>
+
+  <!-- Gallery Section -->
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <figure>
+        <img src="https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf" alt="Cultural Performance">
+      </a>
+      <figcaption>Cultural Dance Performance</figcaption>
+    </figure>
+    <figure>
+        <img src="https://contentstatic.techgig.com/photo/74969192/how-coding-competitions-are-significant-in-a-developers-career.jpg?798505" alt="Coding Contest">
+      </a>
+      <figcaption>Exciting Coding Contest</figcaption>
+    </figure>
+    <figure>
+        <img src="https://hindustanschools.in/wp-content/gallery/annual-sports-meet-2019/PP0A5127.jpg" alt="Sports Event">
+      </a>
+      <figcaption>Sports Meet Highlights</figcaption>
+    </figure>
+    <figure>
+        <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe" alt="Art Exhibition">
+      </a>
+      <figcaption>Creative Art Exhibition</figcaption>
+    </figure>
+    <figure>
+        <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2" alt="Music Concert">
+      </a>
+      <figcaption>Live Music Concert</figcaption>
+    </figure>
+    <figure>
+        <img src="https://images.unsplash.com/photo-1504805572947-34fad45aed93" alt="Closing Ceremony">
+      </a>
+      <figcaption>Grand Closing Ceremony</figcaption>
+    </figure>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 College Annual Fest | Designed with ❤️ by the Fest Team</p>
+    <p><a href="#">Back to top</a></p>
+  </footer>
+</body>
+</html>
